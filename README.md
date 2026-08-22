@@ -1,5 +1,7 @@
 # Vendr Loop
 
+![tests](https://github.com/zubair480/Vendr-Loop/actions/workflows/tests.yml/badge.svg)
+
 Vendr Loop is a Convex-native autonomous SaaS procurement backend built with Next.js 15 and TypeScript. Convex is the only database, scheduler, realtime transport, file store, workflow store, and audit ledger. Pomerium supplies identity, AkashML runs schema-validated agent reasoning, Resend handles negotiation mail, and Zero.xyz is a read-only inbox deep link.
 
 The implementation follows the specifications in `docs/`. The persisted loop is:
